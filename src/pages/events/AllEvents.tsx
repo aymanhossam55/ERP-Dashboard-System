@@ -50,16 +50,6 @@ const AllEvents = () => {
 
     return (
         <div>
-            <style>
-                {`
-                    .dark .ant-pagination .ant-pagination-prev button,
-                    .dark .ant-pagination .ant-pagination-next button {
-                        color: white !important;
-                        border-color: white !important;
-                    }
-                `}
-            </style>
-
             <Modal
                 open={isModalVisible}
                 onCancel={handleCancelDelete}

@@ -100,3 +100,54 @@
 .UploadCompanyImage .ant-upload-select {
     display: block !important;
 }
+
+/* Dark mode: make antd pagination (cursors and page numbers) clearly visible */
+.dark .ant-pagination .ant-pagination-item a,
+.dark .ant-pagination .ant-pagination-item-link,
+.dark .ant-pagination .ant-pagination-prev .ant-pagination-item-link,
+.dark .ant-pagination .ant-pagination-next .ant-pagination-item-link {
+    color: #f8fafc !important;
+}
+
+.dark .ant-pagination .ant-pagination-item:not(.ant-pagination-item-active) {
+    background-color: transparent !important;
+}
+
+.dark .ant-pagination .ant-pagination-item {
+    border-color: #64748b !important;
+}
+
+.dark .ant-pagination .ant-pagination-prev .ant-pagination-item-link,
+.dark .ant-pagination .ant-pagination-next .ant-pagination-item-link {
+    border-color: #64748b !important;
+    background-color: transparent !important;
+}
+
+.dark .ant-pagination .ant-pagination-item-active {
+    border-color: #38bdf8 !important;
+}
+.dark .ant-pagination .ant-pagination-item-active a {
+    color: #38bdf8 !important;
+}
+
+.dark .ant-pagination .ant-pagination-item a:hover,
+.dark .ant-pagination .ant-pagination-prev:hover .ant-pagination-item-link,
+.dark .ant-pagination .ant-pagination-next:hover .ant-pagination-item-link {
+    color: #38bdf8 !important;
+}
+
+.dark .ant-pagination .ant-pagination-disabled .ant-pagination-item-link,
+.dark .ant-pagination .ant-pagination-disabled:hover .ant-pagination-item-link {
+    color: #475569 !important;
+    border-color: #334155 !important;
+}
+
+.dark .ant-pagination .ant-pagination-jump-prev .ant-pagination-item-ellipsis,
+.dark .ant-pagination .ant-pagination-jump-next .ant-pagination-item-ellipsis {
+    color: #f8fafc !important;
+}
+
+.dark .ant-pagination .ant-pagination-jump-prev .ant-pagination-item-link-icon,
+.dark .ant-pagination .ant-pagination-jump-next .ant-pagination-item-link-icon {
+    color: #38bdf8 !important;
+}
