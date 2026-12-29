@@ -7,7 +7,7 @@ import ProtectedRoute from "./components/shared/ProtectedRoute";
 import RoleProtectedRoute from "./routes/RoleProtectedRoute";
 import ERPLoader from "./components/reuse/ERPLoader";
 
-const Login = lazy(() => import("./pages/login/Login"));
+const Login = lazy(() => import("./pages/login/login"));
 const Profile = lazy(() => import("./pages/profile/Profile"));
 const NotFound404 = lazy(() => import("./pages/notFound404/NotFound404"));
 

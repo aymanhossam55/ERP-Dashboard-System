@@ -2,8 +2,7 @@ import axios from "axios";
 import { useAuthStore } from "../Store/authStore";
 
 const apiClient = axios.create({
-    // Main
-    baseURL: "https://backenderp.tanfeethi.com.sa",
+    baseURL: import.meta.env.VITE_API_BASE_URL || "http://localhost:5000",
 });
 
 apiClient.interceptors.request.use((config) => {
