@@ -1,8 +1,16 @@
 import axios from "axios";
 import { useAuthStore } from "../Store/authStore";
 
+const rawBaseURL = import.meta.env.VITE_API_BASE_URL || "http://localhost:5000";
+// Normalize: remove trailing slashes so endpoint paths join correctly
+const baseURL = rawBaseURL.replace(/\/+$/, "");
+
 const apiClient = axios.create({
-    baseURL: import.meta.env.VITE_API_BASE_URL || "http://localhost:5000",
+    baseURL,
+    headers: {
+        "Content-Type": "application/json",
+        Accept: "application/json",
+    },
 });
 
 apiClient.interceptors.request.use((config) => {
